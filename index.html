@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FrenzyCat Support</title>
+<meta name="description" content="Five prey games for your cat. Free to play, Premium to unlock everything.">
+<style>
+:root {
+  --bg-top: #FFF9F2; --bg-mid: #FFF4E8; --bg-bottom: #FFEDDC;
+  --surface: #FFFEFC; --surface-tint: #FFF3E6;
+  --accent: #FF9D4D; --accent-deep: #F0821F; --accent-text: #A84E08;
+  --on-accent: #4A2B10; --accent-soft: #FFE8D2;
+  --lavender: #8B7BFF; --lavender-soft: #EFEAFE;
+  --ink: #3B2A1A; --ink-soft: #7A6A58;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.65; font-size: 16.5px;
+  background: linear-gradient(180deg, var(--bg-top) 0%,
+    var(--bg-mid) 55%, var(--bg-bottom) 100%) fixed;
+}
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; }
+header { text-align: center; padding: 40px 20px 8px; }
+h1 { font-size: 34px; margin: 6px 0 4px; letter-spacing: -0.5px; }
+.tagline { color: var(--ink-soft); margin: 0; font-size: 17px; }
+.paw { width: 44px; height: 44px; vertical-align: -8px; }
+h2 {
+  font-size: 21px; margin: 40px 0 10px; color: var(--accent-text);
+}
+h3 { font-size: 17.5px; margin: 22px 0 6px; }
+p { margin: 10px 0; }
+.card {
+  background: var(--surface); border-radius: 18px; padding: 18px 22px;
+  margin: 14px 0; box-shadow: 0 2px 10px rgba(168, 78, 8, 0.08);
+  border: 1px solid var(--accent-soft);
+}
+.card.tinted { background: var(--surface-tint); }
+table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+th, td { text-align: left; padding: 10px 12px; vertical-align: top; }
+th {
+  color: var(--accent-text); font-size: 14px; text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+tr + tr td, tr + tr th { border-top: 1px solid var(--accent-soft); }
+.price { font-weight: 700; white-space: nowrap; }
+.badge {
+  display: inline-block; background: var(--accent); color: var(--on-accent);
+  font-size: 12.5px; font-weight: 700; border-radius: 999px;
+  padding: 2px 10px; margin-left: 8px; vertical-align: 1px;
+}
+.badge.alt { background: var(--lavender-soft); color: #5B4BC4; }
+.steps { margin: 8px 0 0; padding-left: 22px; }
+.steps li { margin: 7px 0; }
+.faq dt { font-weight: 700; margin-top: 18px; }
+.faq dd { margin: 6px 0 0 0; color: var(--ink); }
+.footer-nav {
+  text-align: center; margin-top: 44px; padding-top: 18px;
+  border-top: 1px solid var(--accent-soft); color: var(--ink-soft);
+  font-size: 14.5px;
+}
+.footer-nav a { color: var(--accent-deep); font-weight: 600;
+  text-decoration: none; }
+.footer-nav a:hover { text-decoration: underline; }
+a { color: var(--accent-deep); }
+.updated { color: var(--ink-soft); font-size: 14px; }
+.note {
+  background: var(--lavender-soft); border-radius: 14px;
+  padding: 12px 16px; font-size: 15px; margin: 14px 0;
+}
+kbd {
+  background: var(--surface-tint); border: 1px solid var(--accent-soft);
+  border-radius: 6px; padding: 1px 7px; font-size: 14.5px;
+}
+@media (max-width: 480px) {
+  h1 { font-size: 28px; }
+  th, td { padding: 8px 8px; }
+  main { padding: 18px 16px 56px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <svg class="paw" viewBox="0 0 64 64" aria-hidden="true"><g fill="#FF9D4D"><ellipse cx="32" cy="42" rx="16" ry="13"/><ellipse cx="14" cy="24" rx="7" ry="9" transform="rotate(-18 14 24)"/><ellipse cx="27" cy="15" rx="7" ry="9" transform="rotate(-6 27 15)"/><ellipse cx="40" cy="15" rx="7" ry="9" transform="rotate(6 40 15)"/><ellipse cx="52" cy="24" rx="7" ry="9" transform="rotate(18 52 24)"/></g></svg>
+  <h1>FrenzyCat Support</h1>
+  <p class="tagline">Five prey games for your cat. Free to play, Premium to unlock everything.</p>
+</header>
+<main>
+
+<div class="card tinted">
+  <p><strong>FrenzyCat</strong> turns a tablet or phone into a hunting
+  ground for your cat: five prey games (mouse, fish, the laser dot,
+  neon bug and butterfly), a favorite-prey test, per-cat profiles and
+  play statistics. It works offline, stores everything on your device,
+  and is designed for short, supervised play sessions.</p>
+</div>
+
+<h2>Premium plans</h2>
+<div class="card">
+  <p>Everything is playable for free with some limits. Premium removes
+  them. Payments are processed securely by Apple &mdash; FrenzyCat never
+  sees your card details.</p>
+  <table>
+    <tr><th>Plan</th><th>Price</th><th>What you get</th></tr>
+    <tr>
+      <td>Monthly</td>
+      <td class="price">$3.99 / month</td>
+      <td>Everything below, renews monthly. Cancel anytime.</td>
+    </tr>
+    <tr>
+      <td>Yearly <span class="badge">Best value</span></td>
+      <td class="price">$19.99 / year</td>
+      <td>Everything below, renews yearly. Save 58% vs monthly.</td>
+    </tr>
+    <tr>
+      <td>Lifetime <span class="badge alt">One time</span></td>
+      <td class="price">$39.99 once</td>
+      <td>Pay once, keep it forever. No renewals, ever.</td>
+    </tr>
+  </table>
+  <p><strong>What Premium unlocks:</strong> all five prey games (free
+  covers the laser's first day), unlimited favorite-prey test retakes
+  (free covers the first run), up to 5 cat profiles (free covers one),
+  full stats history (free covers the last 7 days) and shareable
+  session cards.</p>
+</div>
+
+<h2>Manage or cancel a subscription</h2>
+<div class="card">
+  <p>You can cancel anytime &mdash; the monthly plan does not lock you
+  in. Two ways:</p>
+  <ol class="steps">
+    <li><strong>In the app:</strong> open Settings &rarr; <em>Manage
+      subscription</em> (the in-app Customer Center shows your plan,
+      billing, cancellation and refund requests).</li>
+    <li><strong>On your iPhone/iPad:</strong> open
+      <kbd>Settings</kbd> &rarr; tap your name &rarr;
+      <kbd>Subscriptions</kbd> &rarr; choose FrenzyCat &rarr;
+      <em>Cancel Subscription</em>.</li>
+  </ol>
+  <p>Cancelling stops the next renewal; the paid time you already have
+  keeps working until it ends.</p>
+</div>
+
+<h2>Restore purchases</h2>
+<div class="card">
+  <p>Reinstalled the app or got a new device? Use the
+  <strong>Restore purchases</strong> button &mdash; it lives in three
+  places: the Premium tab, the premium page that appears when a
+  feature is locked, and Settings. Use the same Apple ID you paid
+  with, and Premium comes back.</p>
+</div>
+
+<h2>Refunds</h2>
+<div class="card">
+  <p>Apple handles all billing for FrenzyCat, so refunds go through
+  Apple too. Visit
+  <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>,
+  sign in with your Apple ID, find the FrenzyCat purchase and follow
+  the steps. You can also start a refund request from the in-app
+  Customer Center (Settings &rarr; Manage subscription).</p>
+</div>
+
+<h2>Troubleshooting &amp; tips</h2>
+<div class="card">
+  <dl class="faq">
+    <dt>The laser card says &ldquo;Free for 23h 12m&rdquo;</dt>
+    <dd>That is the free laser trial: the laser dot game is yours free
+    for 24 hours from first launch. When the countdown ends, the laser
+    joins the premium games &mdash; mouse, fish, neon bug and butterfly
+    stay premium from day one.</dd>
+    <dt>My cat ignores the screen</dt>
+    <dd>Keep it short. Play on a stable surface with the screen
+    protected, stay nearby, and put a real toy next to the tablet so
+    the hunt can &ldquo;end&rdquo; physically. Results vary by cat
+    &mdash; genuinely.</dd>
+    <dt>Can I use Premium on more than one device?</dt>
+    <dd>Yes. Sign in with the same Apple ID and tap
+    <em>Restore purchases</em>.</dd>
+    <dt>Where is my data stored?</dt>
+    <dd>Only on your device. FrenzyCat has no accounts and no server
+    that receives your data &mdash; see the
+    <a href="privacy.html">Privacy Policy</a> for the full story.</dd>
+    <dt>Something is broken</dt>
+    <dd>Email us at <a href="mailto:hello@catplay.app">hello@catplay.app</a> with your
+    device model and what happened &mdash; we read everything.</dd>
+  </dl>
+</div>
+
+<h2>Contact</h2>
+<div class="card tinted">
+  <p>Email: <a href="mailto:hello@catplay.app">hello@catplay.app</a></p>
+  <p class="updated">We usually reply within a couple of days.</p>
+</div>
+
+<nav class="footer-nav">
+  <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a><br><br>
+  FrenzyCat &middot; a toy for you and your cat
+</nav>
+</main>
+</body>
+</html>
